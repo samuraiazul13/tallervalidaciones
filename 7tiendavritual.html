@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="logins.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h2>TIENDA VIRTUAL</h2>
+
+        <form id="registroformu">
+            
+            <label>Producto:</label>
+            <input type="text" id="producto" name="formularioregistro" placeholder="Ingrese el nombre del producto" required>
+            <div id="errornombre" class="error"></div>
+            <label>Precio:</label>
+            <input type="text" id="precio" name="registroprecio" placeholder="Ingrese el precio del producto" required>
+            <div id="errorprecio" class="error"></div>
+            <label>Cantidad:</label>
+            <input type="number" id="cantidad" name="registrocantidad" placeholder="Ingrese la cantidad del producto" required>
+            <div id="errorcantidad" class="error"></div>
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script src="7tiendavirtual.js"></script>
+
+</body>
+</html>

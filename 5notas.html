@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Notas</title>
+    <link rel="stylesheet" href="logins.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h2>NOTAS</h2>
+
+        <form id="registroformu">
+
+            <label>Nombre del estudiante:</label>
+            <input type="text" id="nombre"
+                   placeholder="Ingrese el nombre completo">
+            <div id="errornombre" class="error"></div>
+            <label>Nota 1</label>
+            <input type="number" id="nota1"
+                   placeholder="Ingrese la nota 1">
+            <div id="errornota1" class="error"></div>
+            <label>Nota 2</label>
+            <input type="number" id="nota2"
+                   placeholder="Ingrese la nota 2">
+            <div id="errornota2" class="error"></div>
+            <label>Nota 3</label>
+            <input type="number" id="nota3"
+                   placeholder="Ingrese la nota 3">
+            <div id="errornota3" class="error"></div>
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <div id="mensaje"></div>
+        
+    </div>
+
+    <script src="5notas.js"></script>
+
+</body>
+</html>

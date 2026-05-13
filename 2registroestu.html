@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="logins.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h2>REGISTRO DE ESTUDIANTES</h2>
+
+        <form id="registroformu">
+
+            <input type="text" id="nombre" name="formularioregistro" placeholder="Ingrese el nombre completo" required>
+            <div id="errornombre" class="error"></div>
+            <input type="email" id="correo" name="registroemail" placeholder="Ingrese el correo electronico" required>
+            <div id="errorcorreo" class="error"></div>
+            <input type="number" id="edad" name="registroedad" placeholder="Ingrese la edad" required>
+            <div id="erroredad" class="error"></div>
+            <input type="text" id="programa" name="programa" placeholder="Ingrese el programa de estudio" required>
+            <div id="errorprograma" class="error"></div>
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script src="2registroestu.js"></script>
+
+</body>
+</html>

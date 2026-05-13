@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="logins.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h2>REGISTRO DE EMPLEADOS</h2>
+
+        <form id="registroformu">
+            
+            <label>Nombre:</label>
+            <input type="text" id="nombre" name="formularioregistro" placeholder="Ingrese su nombre completo" required>
+            <div id="errornombre" class="error"></div>
+            <label>Cargo:</label>
+            <input type="text" id="cargo" name="registrocargo" placeholder="Ingrese su cargo" required>
+            <div id="errorcargo" class="error"></div>
+            <label>Salario:</label>
+            <input type="number" id="salario" name="registrosalario" placeholder="Ingrese su salario" required>
+            <div id="errorsalario" class="error"></div>
+            <label>Horas extras:</label>
+            <input type="number" id="horasextras" name="registrohorasextras" placeholder="Ingrese el número de horas extras" required>
+            <div id="errorhorasextras" class="error"></div>
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script src="4empleados.js"></script>
+
+</body>
+</html>

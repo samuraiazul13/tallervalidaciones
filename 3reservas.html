@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de reservas</title>
+    <link rel="stylesheet" href="logins.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h2>SISTEMA DE RESERVAS</h2>
+
+        <form id="registroformu">
+            
+            <label>Nombre:</label>
+            <input type="text" id="nombre"
+                   placeholder="Ingrese su nombre completo" required>
+            <div id="errornombre" class="error"></div>
+
+            <label>Número de personas:</label>
+            <input type="number" id="numeropersonas"
+                   placeholder="Ingrese el número de personas" required>
+            <div id="errornumeropersonas" class="error"></div>
+
+            <label>Fecha:</label>
+            <input type="date" id="fecha" required>
+            <div id="errorfecha" class="error"></div>
+
+            <label>Hora:</label>
+            <input type="time" id="hora" min="09:00" max="21:00" required>
+            <div id="errorhora" class="error"></div>
+
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script src="3reservas.js"></script>
+
+</body>
+</html>
